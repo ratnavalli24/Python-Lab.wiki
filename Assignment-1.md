@@ -1,4 +1,4 @@
-                                                        ## LAB ASSIGNMENT 1 ##
+                                      ## LAB ASSIGNMENT 1 ##
 
 Objective: To implement basic python codes
 Features: Main features of the assignment are to get hands on in implementing:
