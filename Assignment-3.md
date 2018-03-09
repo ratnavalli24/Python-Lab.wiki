@@ -22,7 +22,7 @@ Linear Discriminant Analysis is that in which more than 2 classes are taken, whi
 
 Source Code:
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/Assignment%203/Documentation/3-2%20py.PNG?raw=true)
-![](https://github.com/ratnavalli24/Python-Lab/blob/master/Assignment%203/Documentation/OUTPUT%202..PNG?raw=true)
+![](https://github.com/ratnavalli24/Python-Lab/blob/master/Assignment%203/Documentation/3.2%20out.JPG)
 
 Summary :
 
@@ -38,7 +38,7 @@ So, the obtained accuracies are 0.967 and 0.967 for both Linear and RBF respecti
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/Assignment%203/Documentation/3-3.JPG?raw=true)
 
-![](https://github.com/ratnavalli24/Python-Lab/blob/master/Assignment%203/Documentation/OUTPUT%203.1..PNG)
+![](https://github.c)
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/Assignment%203/Documentation/OUTPUT%203.2..PNG)
 
