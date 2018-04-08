@@ -6,7 +6,7 @@
 
 **CLASS ID: 5**
 
-**TASK: **
+TASK: 
 
 1.Implement the Logistic regression with new data set which is not used in class
 2.Show the graph in TensorBoard.
@@ -33,8 +33,7 @@ As I have been taught how to use and work with the Tensorflow from the introduct
 
 **DATASET:**
 
-
-**Step 1: **
+Step 1: 
 
 To import and read the minst dataset from tensorflow.org.
 
@@ -42,13 +41,11 @@ The minst dataset contains the images of handwritten digits from 0 to 9 and only
 
 **PARAMETERS:**
 
-
-**Step 2: **
+Step 2: 
 
  Defining the model parameters, learning rate, epochs and batch size. By batching the data, we can reduce the pain in calculating the gradient of the data and to do this we make use of the placeholders in the tensorflow.
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%201/Documentation/Untitled.png)
-
 
 **Step 3:**
 
