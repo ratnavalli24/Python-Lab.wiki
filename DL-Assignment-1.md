@@ -6,7 +6,6 @@
 
 **CLASS ID: 5**
 
-           
 **TASK: **
 
 1.Implement the Logistic regression with new data set which is not used in class
@@ -34,6 +33,7 @@ As I have been taught how to use and work with the Tensorflow from the introduct
 
 **DATASET:**
 
+
 **Step 1: **
 
 To import and read the minst dataset from tensorflow.org.
@@ -41,6 +41,7 @@ To import and read the minst dataset from tensorflow.org.
 The minst dataset contains the images of handwritten digits from 0 to 9 and only 0 and 1 are used for image setting. A 784-feature vector is created for every image.
 
 **PARAMETERS:**
+
 
 **Step 2: **
 
@@ -53,8 +54,6 @@ The minst dataset contains the images of handwritten digits from 0 to 9 and only
 
 Create weights and bias.
 Shape of w depends on the dimension of X and Y.
-
-
 
 **Step 4:**
 
