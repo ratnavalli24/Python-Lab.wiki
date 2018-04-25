@@ -56,11 +56,15 @@ The parameters I have used for this classification are
 
 The outputs of the code and accuracy for different changes in the hypermeters are shown below:
 
+**FIRST DATA SET**
+
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/3.png)
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/4.png)
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/5.png)
+
+**SECOND DATA SET**
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/6.png)
 
@@ -68,11 +72,15 @@ The outputs of the code and accuracy for different changes in the hypermeters ar
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/8.png)
 
+**THIRD DATA SET**
+
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/9.png)
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/10.png)
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/11.png)
+
+**FOURTH DATA SET**
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/12.png)
 
