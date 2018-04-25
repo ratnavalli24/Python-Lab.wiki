@@ -70,23 +70,21 @@ The outputs of the code and accuracy for different changes in the hypermeters ar
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/7.png)
 
-![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/8.png)
-
 **THIRD DATA SET**
+
+![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/8.png)
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/9.png)
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/10.png)
 
-![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/11.png)
-
 **FOURTH DATA SET**
+
+![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/11.png)
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/12.png)
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/13.png)
-
-![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/14.png)
 
 Out of the shown sets, I found my model works with the highest accuracy with the hyperparameters of the third set.
 
@@ -94,11 +92,11 @@ Out of the shown sets, I found my model works with the highest accuracy with the
 
 Below are the graphs obtained for the cnn model and I have taken the screenshots of accuracy and loss graphs for one of the datasets considered above.
 
+![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/14.png)
+
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/15.png)
 
 ![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/16.png)
-
-![](https://github.com/ratnavalli24/Python-Lab/blob/master/DL%20Assignment%202/Documentation/17.png)
 
 
 
