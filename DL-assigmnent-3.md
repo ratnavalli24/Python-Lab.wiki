@@ -1,4 +1,3 @@
-**# DEEP LEARNING LAB ASSIGNMENT-3**
 
 NAME : AVASARALA RATNAVALLI
 
@@ -16,6 +15,7 @@ The objective of this programming is to learn how the text classification is per
 
 The methods/approaches used for this assignment are:
 •	Basic CNN model which used forward propagation alone.
+
 •	The RNN(&LSTM) models which are know for recurrence along the network.
 
 **IV. Datasets:**
@@ -25,30 +25,48 @@ RNN performs better when there is a sequential or ordered dataset. To utilize th
 **V. Workflow:**
 
 •	Importing all the necessary modules for the text classification.
+
 •	Defining the dataset in a text file and giving the file as input for our model to predict and classify. Here, I used the raw dataset without any filtration.
+
 •	Defining placeholders for input, output, dropout.
+
 •	Defining and initializing the hyperparameters required to improve the accuracy of the model.
+
 •	For the text classification problem, we use embedding layer first followed by convoluting and pooling.
+
 •	For CNN define the embedding layer, then the convoluting with say max-pooling on a taken filter after introducing the non-linearity through activation function.
+
 •	For the other two models the weights with their biases are initialized first.
+
 •	Training of model is to be done and accordingly hyperparameters are to be redefined.
+
 •	The mean-cross entropy loss is calculated, and accuracy is determined.
+
 •	Final scores and predictions are calculated.
+
 •	The graphs are to be obtained.
 
 **VI. Parameters:**
 
 Various Hyperparameters are used in these models. Some of them are listed below
+
 •	Batch size
+
 •	Embedding dimensions
+
 •	Learning rate
+
 •	Filter size
+
 •	Number of classes
+
 •	Number of filters
+
 •	Training epochs
 
 
 **VII. Evaluation and Discussion:**
+
 **1.	CNN**
 
 The below screenshots represent the evaluation of the CNN model on text dataset.
